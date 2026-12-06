@@ -12,12 +12,11 @@ To understand how COVID-19 affected inflation in India.
 
 ## Files
 - `All India Index.csv` - raw CPI data
-- `All_India_Index.xlsx` - analysis with charts
 
 ## Key Findings
-- (Finding 1)
-- (Finding 2)
-- (Finding 3)
+- (Excel)
+- (Data Analysis)
+- (Inflation)
 
 ## Tools Used
 Microsoft Excel (pivot tables, charts)
